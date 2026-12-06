@@ -9,7 +9,7 @@ I build clean, responsive web applications and production websites—combining f
 ### 🚀 Featured Work
 
 - **Sunflower Preschool** — Live production website built for a real client.  
-  🔗 [[Live Site]([enlace-de-sunflower]](https://sunflowerpreschoolak.com/))
+  🔗 [Live Site](https://sunflowerpreschoolak.com/)
 
 - **Developer Portfolio** — Interactive showcase of my web development projects.  
   🔗 [Live Site]([enlace-de-tu-portafolio]) · [Repository]([enlace-del-repo])
