@@ -9,12 +9,12 @@ I build clean, responsive web applications and production websites—combining f
 ### 🚀 Featured Work
 
 - **Sunflower Preschool** — Live production website built for a real client.  
-  🔗 [Live Site]([enlace-de-sunflower])
+  🔗 [[Live Site]([enlace-de-sunflower]](https://sunflowerpreschoolak.com/))
 
 - **Developer Portfolio** — Interactive showcase of my web development projects.  
   🔗 [Live Site]([enlace-de-tu-portafolio]) · [Repository]([enlace-del-repo])
 
-- **[Nombre de tu proyecto Full-Stack con Django/React]** — *[Descripción en 1 línea: ej. Full-stack web app with authentication, REST API, and PostgreSQL.]*  
+- **[Project Full-Stack with Django/React]** —  
   🔗 [Live Demo]([enlace-demo]) · [Repository]([enlace-del-repo])
 
 ---
