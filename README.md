@@ -48,6 +48,6 @@ I build clean, responsive web applications and production websites—combining f
 
 ### 📫 Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)]([enlace-de-tu-linkedin])
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/esteban-baham%C3%B3n-895abb333/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=google-chrome&logoColor=white)]([enlace-de-tu-portafolio])
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:[tu-correo@email.com])
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:[estbust1@email.com])
